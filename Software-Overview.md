@@ -6,7 +6,6 @@ Der controller ersetzt das bioloid interface:
 4 launch files:
 
 **init_controller (init_controller.launch):** startet alles, Manager, controller, joint_state publisher und tf transform
-
 **1. holy_manager (holy_manager.launch):** Manager für alle 18 controller für die joints
 
 **2. start_controller (start_controller.launch):** startet alle 18 controller
@@ -27,7 +26,7 @@ Moveit Konfiguration, von Setup assistant generiert und leicht modifiziert für 
 **2. moveit_rviz (moveit_rviz.launch):** rviz Visualisierung
 
 
-## holy ## 
+## holy ##
 
 User code package: Hier kommt unser code hin für Laufalgorithmen etc.
 
