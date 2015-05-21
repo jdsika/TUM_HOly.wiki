@@ -3,7 +3,7 @@ Eine Übersicht über alle Packages, launch files und nodes. Launch files und no
 Pakete _dynamixel_motor_ und _moveit_plugins_ werden für controller benötigt.
 Der controller ersetzt das bioloid interface:
 
-4 launch files:
+**4 launch files:**
 
 **init_controller (init_controller.launch):** startet alles, Manager, controller, joint_state publisher und tf transform
 
