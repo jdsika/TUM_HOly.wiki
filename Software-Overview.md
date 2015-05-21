@@ -5,14 +5,14 @@ Der controller ersetzt das bioloid interface:
 
 **4 launch files:**
 
-**init_controller (init_controller.launch):** startet alles, Manager, controller, joint_state publisher und tf transform
+_init_controller (init_controller.launch):_ startet alles, Manager, controller, joint_state publisher und tf transform
 
-**1. holy_manager (holy_manager.launch):** Manager für alle 18 controller für die joints  
-**2. start_controller (start_controller.launch):** startet alle 18 controller  
-**4. init_tf_transform (init_tf_transform .launch):** startet das Publishen von TF-transform, benötigt /joint_states
+_1. holy_manager (holy_manager.launch):_ Manager für alle 18 controller für die joints  
+_2. start_controller (start_controller.launch):_ startet alle 18 controller  
+_4. init_tf_transform (init_tf_transform .launch):_ startet das Publishen von TF-transform, benötigt /joint_states
 
-1 node:  
-**3. holy_joint_state_publisher:** published alle Joint States in /joint_states
+**1 node:  **
+_3. holy_joint_state_publisher:_ published alle Joint States in /joint_states
 
 ## moveit_config ##
 Moveit Konfiguration, von Setup assistant generiert und leicht modifiziert für controller.
