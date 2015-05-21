@@ -1,6 +1,8 @@
 Eine Übersicht über alle Packages, launch files und nodes. Launch files und nodes in Reihenfolge starten.  
-launch file: [Usage:roslaunch package_name launch_file]  
-node: [Usage:rosrun package_name node_name]  
+
+**Usage:**
+launch file: [roslaunch package_name launch_file]  
+node: [rosrun package_name node_name]  
 ## holy_controllers ##
 Pakete _dynamixel_motor_ und _moveit_plugins_ werden für controller benötigt.
 Der controller ersetzt das bioloid interface:
