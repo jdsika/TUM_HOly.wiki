@@ -21,15 +21,15 @@ _3. holy_joint_state_publisher:_ published alle Joint States in /joint_states
 ## moveit_config ##
 Moveit Konfiguration, von Setup assistant generiert und leicht modifiziert für controller.
 
-** 2 wichtige launch files: ** 
+**2 wichtige launch files:**  
 _1. move_group (move_group.launch):_ startet move_group, für Planung und Ausführung von Trajektorien  
 _2. moveit_rviz (moveit_rviz.launch):_ rviz Visualisierung
 
 ## holy ##
 User code package: Hier kommt unser code hin für Laufalgorithmen etc.
 
-** 1 launch file: ** 
+**1 launch file:**
 _1. init_holy (init_holy.launch):_ startet ganzes System, controller (init_controller.launch) und move_group.launch
 
-** 1 node:**  
+**1 node:**  
 _walk:_ Lauf-modus
