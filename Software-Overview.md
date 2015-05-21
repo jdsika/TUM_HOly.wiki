@@ -6,8 +6,8 @@ Der controller ersetzt das bioloid interface:
 4 launch files:
 
 **init_controller (init_controller.launch):** startet alles, Manager, controller, joint_state publisher und tf transform
-**1. holy_manager (holy_manager.launch):** Manager für alle 18 controller für die joints
 
+**1. holy_manager (holy_manager.launch):** Manager für alle 18 controller für die joints  
 **2. start_controller (start_controller.launch):** startet alle 18 controller
 
 **4. init_tf_transform (init_tf_transform .launch):** startet das Publishen von TF-transform, benötigt /joint_states
